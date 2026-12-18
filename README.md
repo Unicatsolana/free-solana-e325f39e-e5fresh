@@ -29,3 +29,5 @@ Deterministic, Python standard library only, no network, no clock, no
 randomness. `vendor/makefun_bars.py` is the kit SDK shim. See
 `NOTES.md` for the scoring extraction and `AUDIT.md` for the board
 audit this version is accountable to.
+
+Bounty: https://make.fun/bounty/u-tidy-panda-57-1115-free-solana-e325f39e
